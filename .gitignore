@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+backend/.venv/
+backend/__pycache__/
+backend/.pytest_cache/
+*.py[cod]
+.DS_Store

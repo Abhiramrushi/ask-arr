@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "owner": {"display_name": null, "headline": null, "location": null, "summary": null},
+  "verified_facts": [],
+  "projects": [
+    {
+      "name": "Ruvi AI",
+      "status": "in development",
+      "published": false,
+      "summary": "An unpublished project currently in development.",
+      "public_url": null,
+      "verified_details": []
+    }
+  ],
+  "experience": [],
+  "education": [],
+  "skills": [],
+  "contact": {"email": null, "public_links": []}
+}

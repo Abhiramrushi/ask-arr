@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin:0; background:#070b12; color:#e8f0f8; font-family:'DM Sans',sans-serif; }
+::selection { background:rgba(93,228,255,.28); }
+.grid-noise { background-image:linear-gradient(rgba(93,228,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(93,228,255,.025) 1px,transparent 1px); background-size:48px 48px; mask-image:linear-gradient(to bottom,black,transparent 90%); }
+.orb { background:radial-gradient(circle,rgba(37,161,192,.17),rgba(7,11,18,0) 68%); }
+.scrollbar::-webkit-scrollbar { width:4px; }.scrollbar::-webkit-scrollbar-thumb { background:#263647;border-radius:4px; }
+@keyframes pulse-ring { 0%,100% { transform:scale(.94);opacity:.5 } 50% { transform:scale(1.08);opacity:1 } }
+.pulse-ring { animation:pulse-ring 3.5s ease-in-out infinite; }
